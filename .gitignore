@@ -1,0 +1,5 @@
+.streamlit/
+.venv/
+data/
+__pycache__/
+*.jpg
