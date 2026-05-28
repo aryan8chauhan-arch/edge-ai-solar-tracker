@@ -1,4 +1,4 @@
-# ☀️ Edge AI Smart Solar Tracker
+# ☀️ Vision based Sun tracking solar panel using EdgeAI
 
 [![Python Version](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/downloads/)
 [![Framework](https://img.shields.io/badge/Edge%20AI-LiteRT%20(TFLite)-orange)](https://www.tensorflow.org/lite)
